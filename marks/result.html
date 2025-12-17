@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media print {
+            .no-print {
+                display: none;
+            }
+
+            .result-card {
+                padding: 20px;
+                margin: 20px;
+                border: 1px solid #000;
+            }
+
+            .result-table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+
+            .result-table td,
+            .result-table th {
+                border: 1px solid #000;
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <select id="selectexam">
+        <option value="unittest1">Unit Test 1</option>
+        <option value="quarterly">Quarterly</option>
+        <option value="unit2">Unit Test 2</option>
+        <option value="halfyearly">Half Yearly</option>
+        <option value="unit3">Unit Test 3</option>
+        <option value="annual">Annual</option>
+    </select>
+    <input type="text" id="studentforresult" name="search" placeholder="Search by name"><br><br>
+
+    <button onclick="generateResultPDF(selectedStudent, document.getElementById('selectexam').value)">Download
+        PDF</button>
+    <button onclick="showPrintableResult(document.getElementById('studentforresult').value, document.getElementById('selectexam').value)">Print
+        Result</button>
+    <button onclick="exportResultsToCSV(selectedGrade, document.getElementById('selectexam').value)">Export to
+        CSV</button>
+
+    <script src="js/student.js"></script>
+    <script src="js/student_manager.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/result.js"></script>
+</body>
+
+</html>

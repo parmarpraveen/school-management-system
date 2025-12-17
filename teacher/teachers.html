@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- <link rel="stylesheet" href="css/styles.css"> -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <title>Document</title>
+</head>
+
+<body>
+  <div class="bg-gray-100 p-4 flex flex-row gap-4 ">
+    <div class="dashboard bg-blue-200 gap-2">
+      <h2>Welcome </h2>
+      <nav class="flex flex-col gap-2">
+        <a class="flex items-center gap-1" href="students.html"> <i class="fas fa-user-graduate"></i> <span
+            class="hidden sm:block">Students</span></a>
+        <a class="flex items-center gap-1" href="teachers.html"> <i class="fas fa-chalkboard-teacher"></i> <span
+            class="hidden sm:block">Teachers</span></a>
+        <a class="flex items-center gap-1" href="classes.html"> <i class="fas fa-school"></i> <span
+            class="hidden sm:block">Classes</span></a>
+        <a class="flex items-center gap-1" href="attendance.html"> <i class="fas fa-calendar-check"></i> <span
+            class="hidden sm:block">Attendance</span></a>
+        <a class="flex items-center gap-1" href="reports.html"> <i class="fas fa-file-alt"></i> <span
+            class="hidden sm:block">Reports</span></a>
+      </nav>
+    </div>
+    <div class="rightcontainerdiv bg-gray-600 border-2 gap-3 border-gray-400 rounded-md p-2">
+      <div class="topbar flex flex-row justify-between p-1 bg-slate-300 rounded-lg" id="topbar">
+        <div class="search-bar">
+          <button><i class="fas fa-search"></i></button>
+          <input type="text" placeholder="Search..." />
+        </div>
+        <div class="user-info">
+          <i class="fas fa-comment"></i>
+          <span class="username">Admin</span>
+          <i class="fas fa-user"></i>
+        </div>
+      </div>
+      <div class="teacherlist mt-1">
+        <div class="topbar flex flex-row justify-between p-1  bg-slate-300 rounded-lg" id="topbar">
+          <h2 class="text-black font-bold">Teachers</h2>
+          <div class="search-bar">
+            <button><i class="fas fa-search"></i></button>
+            <input type="text" placeholder="Search..." />
+          </div>
+          <div class="flex flex-row gap-4">
+            <button class="filter-teacher-btn"><i class="fas fa-filter"></i></button>
+            <button class="add-teacher-btn"><i class="fas fa-plus"></i></button>
+            <button class="sort-teacher-btn"><i class="fas fa-sort"></i></button>
+          </div>
+        </div>
+        <div class="teacher-list-container mt-4">
+          <ul class="teacher-list font-sans" id="teacher-list"></ul>
+          <!-- Edit Modal (hidden by default) -->
+          <div id="editModal" class="fixed inset-0 bg-black bg-opacity-50  items-center justify-center hidden z-50">
+            <div class="bg-white p-6 rounded-lg w-full max-w-md shadow-lg">
+              <h2 class="text-lg font-bold mb-4">Edit Teacher</h2>
+
+              <form id="editTeacherForm" class="flex flex-col gap-3">
+                <input type="text" id="editName" class="border p-2 rounded" placeholder="Name">
+                <input type="text" id="editContact" class="border p-2 rounded" placeholder="Contact">
+                <input type="text" id="editSubjects" class="border p-2 rounded"
+                  placeholder="Subjects (comma-separated)">
+                <input type="text" id="editClassTeacherOf" class="border p-2 rounded"
+                  placeholder="Class Teacher Of (comma-separated)">
+
+                <div class="flex justify-end gap-2 mt-4">
+                  <button type="button" onclick="closeModal()"
+                    class="bg-gray-400 px-4 py-2 rounded text-white">Cancel</button>
+                  <button type="submit" class="bg-blue-500 px-4 py-2 rounded text-white">Save</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+        <div class="pagination flex items-center gap-4 justify-center mt-2 bg-slate-50 p-2 rounded-lg">
+          <button class="prev-page bg-red-300 px-2 rounded-xl"><i class="fas fa-chevron-left"></i></button>
+          <span class="page-info">Page 1 of 10</span>
+          <button class="next-page bg-red-300 px-2 rounded-xl"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <script src="js/teachers.js"></script>
+</body>
+
+</html>

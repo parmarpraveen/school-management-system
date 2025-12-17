@@ -1,0 +1,32 @@
+<!-- login.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login - School Management System</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <h2>School Management System</h2>
+      <form id="loginForm">
+        <input
+          id="username"
+          type="text"
+          placeholder="Username or Email"
+          required
+        />
+        <input id="password" type="password" placeholder="Password" required />
+        <select id="role" required>
+          <option value="">Select Role</option>
+          <option value="admin">Admin</option>
+          <option value="teacher">Teacher</option>
+          <option value="student">Student</option>
+          <option value="parent">Parent</option>
+        </select>
+        <button type="submit" onclick="login(event)">Login</button>
+      </form>
+    </div>
+    <script src="js/login.js"></script>
+  </body>
+</html>
