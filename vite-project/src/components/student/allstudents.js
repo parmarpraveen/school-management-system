@@ -1,0 +1,58 @@
+export const tableHeader = [
+  { name: "Name", value: "name" },
+  { name: "Date of Birth", value: "dob" },
+  { name: "Grade", value: "grade" },
+  { name: "Contact", value: "contact" },
+  { name: "Gender", value: "gender" },
+  { name: "Category", value: "category" },
+  { name: "Religion", value: "religion" },
+  { name: "Father's Name", value: "fathersname" },
+  { name: "Mother's Name", value: "mothersname" },
+  { name: "Occupation", value: "occupation" },
+  { name: "Address", value: "address" },
+  { name: "Parent Contact", value: "parentcontactno" },
+  { name: "Aadhar", value: "aadhar" },
+  { name: "SSMID", value: "sssmid" },
+  { name: "Actions", value: "actions" },
+  { name: "Enrollment Date", value: "enrollment_date" },
+];
+export const grades = [
+  "All",
+  "Nursery",
+  "LKG",
+  "UKG",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+];
+export const details = [
+  "Address",
+  "Parent Contact",
+  "Aadhar",
+  "SSMID",
+  "Gender",
+  "Caste",
+  "Religion",
+  "Father's Name",
+  "Mother's Name",
+  "Occupation",
+  "Enrollment Date"
+];
+export const category = ["General", "OBC", "SC", "ST", "Other"];
+export const religion = [
+  "Hinduism",
+  "Islam",
+  "Christianity",
+  "Buddhism",
+  "Judaism",
+  "Other",
+];

@@ -1,0 +1,118 @@
+
+.employee-form-container {
+    /* padding: 3rem 1.5rem; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.employee-form-card {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    padding: 3rem;
+    width: 100%;
+    max-width: 900px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.employee-form-header {
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.employee-form-header h1 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: #2d3748;
+    margin: 0;
+    letter-spacing: -0.025em;
+}
+
+.employee-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.employee-form-group {
+    margin-bottom: 1.5rem;
+}
+
+.employee-form-group.full-width {
+    grid-column: span 2;
+}
+
+.employee-form-label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #4a5568;
+    margin-bottom: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.employee-form-input {
+    width: 100%;
+    padding: 0.875rem 1.25rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 1rem;
+    color: #1a202c;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    background-color: #ffffff;
+}
+
+.employee-form-input:focus {
+    outline: none;
+    border-color: #667eea;
+    background-color: #7acaaf;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.15);
+    transform: translateY(-1px);
+}
+
+.employee-form-actions {
+    margin-top: 2.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Custom styling for MUI Button to match the theme */
+.employee-form-actions button {
+    padding: 1rem 3rem !important;
+    border-radius: 12px !important;
+    font-weight: 700 !important;
+    text-transform: none !important;
+    font-size: 1.1rem !important;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    box-shadow: 0 10px 15px -3px rgba(118, 75, 162, 0.4) !important;
+    transition: all 0.3s ease !important;
+}
+
+.employee-form-actions button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 25px -5px rgba(118, 75, 162, 0.5) !important;
+}
+
+@media (max-width: 768px) {
+    .employee-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .employee-form-group.full-width {
+        grid-column: span 1;
+    }
+
+    .employee-form-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .employee-form-header h1 {
+        font-size: 1.75rem;
+    }
+}
